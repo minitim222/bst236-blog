@@ -50,7 +50,7 @@
               line-height: 1.5;
             "
           >
-            <div>Last updated: <span id="last-updated">2026-11-29 05:49 UTC</span></div>
+            <div>Last updated: <span id="last-updated">2026-12-01 14:30 UTC</span></div>
             <div>Query: <span>statistics, causal+inference, machine+learning</span></div>
           </div>
         </div>
@@ -101,340 +101,340 @@
           <div class="paper-list">
             <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34926v1" target="_blank" rel="noopener noreferrer">
-      Magnons in solids with correlated atomic and nanoscale disorder
+    <a href="https://arxiv.org/pdf/2611.41912v1" target="_blank" rel="noopener noreferrer">
+      JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Alex Moorhouse, Joseph Barker, Michele Simoncelli</span>
+    <span class="paper-authors">Måns Holmberg, Néstor Espinoza, Yanbo Pan, Ryan J. MacDonald, Maria E. Steinrueck, Thomas Kennedy, Dominic Samra, Luis Welbanks, Rafael Brahm, Eva-Maria Ahrer, Duncan A. Christie, Wolf Cukier, Carlos Gascón, Kevin Heng, Nathan J. Mayne, Matthew C. Nixon, Diana Powell, Emily Rauscher, Yoav Rotman, Arjun B. Savel</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Atomic defects and disorder affect both the microscopic magnon excitations and the macroscopic physical properties of real-world magnetic materials. The rationalization of this relation has hitherto remained elusive, because of the intertwined challenges of simulating with quantum accuracy atomic- and nanoscale inhomogeneities and correlations, and their effect on the magnon spectral function determining observables such as spin stiffness. Here, we introduce a theoretical and computational framework to address these challenges. First, we develop the Coupled Optimization of SpIN Environment (COSINE) algorithm for efficiently relaxing the atomic structure and magnetic configuration of a solid with defects or disorder to a local energy minimum. Then, we discuss how to efficiently obtain exchange interactions accounting for local compositional, structural, and magnetic-moment inhomogeneities. Finally, we develop a paraunitary unfolding approach for Bogoliubov bosons, which allows us to predict the magnon spectral function in materials with any magnetic order, including systems with canting and full, partial, or no magnetic-moment compensation. We showcase our approach in a representative defective ferrimagnet for generality, and then combine it with state-of-the-art spin-informed machine-learning potentials to quantitatively predict how nonuniformities in the spatial distribution of vacancy defects control blurring of effective magnon bandstructures.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34926v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">The quality of JWST observations has opened a new frontier in exoplanet atmospheric characterisation, enabling transmission spectroscopy to directly resolve the terminator and probe atmospheric dynamics. We present two JWST/NIRSpec transmission spectra of the hot Jupiter Kepler-12 b that resolve the planet&#x27;s morning and evening limbs. We identify pronounced limb asymmetries, with temperatures at 1 mbar of $1546_{-63}^{+65}$ K and $900_{-100}^{+110}$ K on the evening and morning limbs, respectively, corresponding to a temperature contrast of $650_{-140}^{+130}$ K. The morning limb is also substantially cloudier, while the evening limb shows no evidence for aerosols in the observable atmosphere. This temperature contrast is markedly larger than predicted by general circulation models ($\lesssim300$-$400$ K) and exceeds previous measurements for other exoplanets ($\lesssim450$ K). We detect H$_2$O ($\ln B = 350.9$) and CO$_2$ ($\ln B = 8.2$), and find evidence for H$_2$S ($\ln B = 4.1$), and infer subsolar elemental abundances. Despite the strong thermal and aerosol contrasts, we find no statistically significant differences in gas-phase abundances between the limbs, although a higher CO$_2$ abundance on the morning limb is weakly favoured. In addition to spatial structure, we detect significant visit-to-visit variability, although its physical origin remains more uncertain: it could arise from changes in the planetary atmosphere, such as cloud variability, or from potential stellar variability. We further show that properly accounting for inter-wavelength and inter-limb covariance is essential for limb-resolved spectroscopy, yielding substantially improved constraints on atmospheric properties. Together, these results demonstrate JWST transmission spectroscopy as a robust probe of thermal asymmetries and aerosol distributions in giant exoplanet atmospheres.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41912v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34912v1" target="_blank" rel="noopener noreferrer">
-      LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE
+    <a href="https://arxiv.org/pdf/2611.41910v1" target="_blank" rel="noopener noreferrer">
+      SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Jiachen An, Sijie Zhao, Le Li, Hongyu Liu, Zhiyuan Li, Tianyu Yang, Xiaoyu Kong, Xunliang Cai, Yong Zhang, Chi-Man Pun, Xiaoming Wei, Xiaodong Cun</span>
+    <span class="paper-authors">Chenchen Jing, Hongli Guo, Huarong Jia, Tianwei Bai, Che Sun, Yang Liu, Chunhua Shen</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">While video diffusion models have grown faster and increasingly streamable, the video VAE remains a primary latency bottleneck across interactive generation and editing pipelines. Existing VAEs and their acceleration methods rely mainly on heavy convolutions or full frame attention, and most focus only on decoding, leaving encoding costly for streaming conditional generation and editing. This raises a natural question: Do video VAE encoding and decoding actually require such global spatiotemporal modeling? By analyzing the effective receptive fields of pretrained video VAEs, we find that both encoding and decoding a patch rely almost entirely on its spatial and temporal neighbors. To exploit this strong locality, we introduce LiveVAE, a streaming encoder and decoder built on causal window attention, which cuts per frame compute while keeping the temporal KV cache bounded for streaming. Decoupled encoder/decoder distillation followed by joint finetuning preserves the pretrained latent space, making LiveVAE a drop-in replacement for the original VAE. On MiniMax-H3, LiveVAE achieves 5.2-6.2x faster encoding and 3.0-3.3x faster decoding than the official VAE with higher PSNR. Paired with our dedicated inference infrastructure, LiveVAE pushes the speedup to 13.4x with almost no quality loss. Code and models will be released.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34912v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41910v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34895v1" target="_blank" rel="noopener noreferrer">
-      Schrödinger&#x27;s Legacy: The Wave Function and Quantum Reality
+    <a href="https://arxiv.org/pdf/2611.41900v1" target="_blank" rel="noopener noreferrer">
+      Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Davide Romano, Massimiliano Badino</span>
+    <span class="paper-authors">Jiming Zheng, Zhiyue Lu</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">The article discusses how Schrödinger arrived at the formulation of wave mechanics and his legacy on the philosophy of quantum mechanics, focusing in particular on the metaphysics of the wave function. Schrödinger&#x27;s interpretation of the wave function as electron charge density is generally dismissed or presented only as a curious historical example in the literature. On a closer look, however, while this interpretation was eventually abandoned in favor of Born&#x27;s statistical interpretation, Schrödinger&#x27;s idea survived in modern realist approaches to the wave function, such as the mass-density approach and the multi-field interpretation. It also proved to be of great utility in modern techniques and approximations in quantum chemistry to compute the shape of atoms and molecules. Overall, Schrödinger&#x27;s interpretation of the wave function and his realist understanding of quantum mechanics paved the way to modern attempts to define a clear ontology of the microscopic world, a tradition that survived the Copenhagen interpretation of Bohr and Heisenberg and that is still present today.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34895v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Accurate timekeeping underpins precision measurement and navigation and enables the temporal coordination of biological processes. At microscopic scales, time can be inferred from stochastic events, whose fluctuations impose fundamental limits on timing precision. In autonomous Markov jump processes, event order carries no additional timing information beyond transition counts when the boundary states are known. We show that memory can break this equivalence. We establish finite-time kinetic and clock uncertainty relations for jump processes with general history dependence. We identify three distinct classes of observation for time estimation and uncover a hierarchy of fundamental limits on clock precision. In an equilibrium molecular model with dynamic disorder, retaining event order eliminates the divergent contribution of slow rate fluctuations to the optimal timing variance. For thermally activated switching, this yields an exponential precision advantage over counting statistics alone. Our results establish the organization of stochastic events as a physical resource for timekeeping.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41900v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34888v1" target="_blank" rel="noopener noreferrer">
-      The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning
+    <a href="https://arxiv.org/pdf/2611.41895v1" target="_blank" rel="noopener noreferrer">
+      A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Gaia Grosso, Sergio Rodriguez-Benitez, Louis Lyons</span>
+    <span class="paper-authors">Andy H. Y. Chen, Chia-Jui Chou, Kuo-Chuan Pan, Yi Yang, Shih-Chieh Hsu, Albert K. H. Kong, En-Tzu Lin, Lupin C. -C. Lin, Yu-Chiung Lin, Li-Ting Ma, Surojit Saha, Sut-Ieng Tam, Shu-Wei Yeh</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">The look-elsewhere effect (LEE) arises when the location of an effect in parameter space is not specified in advance: scanning many locations inflates the significance of the largest excess, and the local $p$-value must be corrected into a global one. A well-established framework, rooted in the work of Davies and operationalised for particle physics by Gross and Vitells, provides this correction for scans over continuous parameters. Some aspects, however, remain unsettled. The definition of &quot;elsewhere&quot; is ambiguous and ranges from a single distribution to an entire experimental programme. Moreover, the analytical shortcuts of the classical framework do not carry over to searches based on machine learning (ML), which are affected by an implicit post-selection bias that depends on the model&#x27;s resolution and expressiveness. This review covers the LEE in searches for new physics at colliders, from its statistical foundations to these modern challenges. We discuss the corrections for continuous scans and for multiple discrete tests, illustrated with simple numerical examples, and the interaction between ML and the LEE, which we connect to the broader literature on selective inference. We highlight open problems, including the computational cost of empirical calibration for complex models and the development of analytical shortcuts for ML test statistics, and offer recommendations for reporting discovery significance in both classical and ML-based searches in particle physics.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34888v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Gravitational-wave astronomy has achieved remarkable success in detecting compact binary coalescences. However, detecting core-collapse supernovae (CCSNe) remains challenging because their gravitational-wave strains are expected to be weak at ground-based detectors, and the waveform information can be contaminated by transient noise artifacts (glitches) present in the detector. In this work, we present CCSNet, a machine learning-based binary classification framework designed to identify CCSN signals in observational strain data by distinguishing them from glitches. We trained ML models with different CCSN injection configurations using 31 three-dimensional self-consistent core-collapse supernova gravitational simulations. The variation in injection configurations includes the selection of the simulation template group, signal durations, and the number of detectors. After training, we test the CCSN sensitivity under different types of background regarding the existence of glitch signals. We assess the sensitivity of the model when 50% of injected signals were recovered with a 95% glitch rejection rate. Compared to the background without glitch signals, our model preserves approximately 92% of the signal-to-noise ratio (SNR) sensitivity when glitch signals overlap with CCSN signals. Moreover, the glitch mitigation behavior for CCSN detection can be extended to single-detector data, where approximately 75% of the SNR sensitivity is preserved compared to the dual-detector setup. These results demonstrate that CCSNet can be used to search for CCSN signals when the detector is not in an ideal situation for traditional detection methods.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41895v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34887v1" target="_blank" rel="noopener noreferrer">
-      Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits
+    <a href="https://arxiv.org/pdf/2611.41890v1" target="_blank" rel="noopener noreferrer">
+      Dicke superradiance without entanglement: an exact spin-coherent-state diffusion
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Cristiano Landi, Alessio Cascione, Riccardo Guidotti</span>
+    <span class="paper-authors">Darius Bostan</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Decision trees are among the most well-known interpretable models in Machine Learning. Over the years, a wide variety of strategies have been proposed to define split conditions within the greedy learning framework, aiming to guide instance routing and enhance predictive performance. These strategies range from axis-parallel and oblique splits based on feature values to proximity-based splits using exemplar instances and more complex hybrid approaches. However, no single method has emerged as universally superior. In this work, we present two key contributions to the construction of greedy decision trees. First, we propose a hybrid tree architecture that integrates both feature-based and case-based splits, allowing for heterogeneous splits throughout the tree. Second, we introduce a novel type of split that leverages a selective case-based approach: when a split is needed, our method searches for the most informative subset of features to define the split, effectively balancing the specificity of case-based methods with the simplicity of feature-based ones. Experiments on a diverse set of tabular datasets show that our method outperforms standard decision trees and achieves performance on par with ensemble methods, while producing shallow trees that retain or even improve predictive accuracy.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34887v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">We give an alternative, constructive proof that, starting from the fully excited state, the atomic density matrix of the Dicke superradiance model is, at all times and for an arbitrary number of atoms $N=2j$, a statistical mixture of spin-$j$ coherent states, each a product of identical spin-$1/2$ coherent states: all atoms share the same single-atom state. This provides an explicit, fully separable decomposition and shows that the Dicke cascade does not generate entanglement among the atoms. The proof builds on an exact phase-space description of superradiance, in which the Lindblad equation is mapped onto a second-order equation for the Glauber-Sudarshan $P$ function over spin coherent states. Owing to the phase invariance of the problem, this equation reduces to a one-dimensional Fokker-Planck equation with non-negative diffusion, which ensures that the phase-averaged $P$ function remains a genuine probability distribution throughout the decay.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41890v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34873v1" target="_blank" rel="noopener noreferrer">
-      Robust large-scale approximate solutions of the constrained Kemeny aggregation ranking problem
+    <a href="https://arxiv.org/pdf/2611.41887v1" target="_blank" rel="noopener noreferrer">
+      Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Xuan Kien Phung, Sylvie Hamel</span>
+    <span class="paper-authors">Dravyansh Sharma</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">The Kemeny aggregation ranking problem consists of computing the consensus rankings of an election with respect to the well-known Kemeny-Young voting method. These consensus rankings satisfy many fundamental properties and are the geometric medians of the votes in the election under the Kendall-tau distance which counts the number of pairwise disagreements. While having various applications in computational social choice, machine learning, operations research, and biology, the problem of computing the consensus rankings is NP-hard and encounters a severe bottleneck in practice. In this paper, we consider the more general Kemeny aggregation ranking problem under immutable input pairwise constraints and propose robust and scalable approximate methods with provable guarantees. We thus provide an algorithmic solution to the more general constrained problem of incorporating a posteriori immutable pairwise constraints into past rankings (e.g., historical voter ballots or legacy laboratory assays) without incurring the cost of generating new data. Our base algorithm $Γ$-XCC provides a source of rankings with a bounded constant approximation factor. $Γ$-XCC generalizes the Copeland ranking method and satisfies the constrained Condorcet consistency property, an extension of the Condorcet winner criterion for elections with immutable pairwise constraints. Thereby, our methods provide large-scale solutions that address the reliability and explainability issues. Our algorithms are also applicable to weighted tournaments with input pairwise constraints and satisfy similar properties in this larger context.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34873v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chvátal-Gomory cut, choosing shared multipliers across integer programs is NP-complete and exhibits constant-additive approximation hardness. Choosing a power-mean linkage exponent that realizes a prescribed root split (target 2-cluster) is NP-hard. Tuning one scalar Lasso penalty to achieve zero standard squared validation error on a compact interval bounded away from zero is NP-complete. We establish NP-hardness of constant-step-size gradient-descent ERM on piecewise-quadratic objectives and statistical capacity lower bounds for step sizes, schedules, and initialization. We complement our worst-case hardness results with some positive results under smoothed analysis. Independent Gaussian design perturbations yield polynomial expected Lasso path length, we obtain sharper bounds than Li and Singer. In power-mean linkage clustering, independent bounded-density distances yield polynomial expected number of distinct cluster trees and oracle-efficient ERM. Conversely, an enhanced aggregated-CG construction remains hard under independently perturbed nonzero coefficients.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41887v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34859v1" target="_blank" rel="noopener noreferrer">
-      Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines
+    <a href="https://arxiv.org/pdf/2611.41881v1" target="_blank" rel="noopener noreferrer">
+      Semiparametric causal mediation analysis with high-dimensional mediators: A sparse single-index model approach
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Rickard Brännvall, Henrik Forsgren, Erik Ylipää, Aslak Felin, Michael Popoff, Susanne Stenberg</span>
+    <span class="paper-authors">Yi Zhao, Siyuan Ping, Wanzhu Tu, Fan Li</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">The Guidelines 02/2026 on anonymisation of the European Data Protection Board (EDPB), published for consultation in July 2026, assess anonymity relative to the entities that may access data. They bring AI models into scope and call for testing, but do not say how a re-identification test should be designed or validated, or how far its result counts as evidence. Building on our reply to the consultation, we describe a framework based on a secure processing environment whose outputs are reviewed before release (an airlock), and distinguish forms of release and three types of evidence: formal, empirical and indirect. We raise seven open questions, each with a scenario, and examine their technical side in three settings: the release of model weights (the trained parameters of a machine learning model), review at an airlock, and regulatory sandboxes, in which an authority supervises development and testing. In each setting the assessment depends on how far a test result can be relied on, since a failed re-identification attempt may mean only that the test was too weak. Drawing on measurement practice in other regulated fields, we call for re-identification tests to be validated as measurement methods, with stated detection limit, bias and uncertainty.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34859v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Causal mediation analysis has been widely used in biomedical research to understand underlying mechanisms. With multiple candidate mediators, identification of the causal effect and related mediators becomes challenging. In this study, a semiparametric causal mediation framework is proposed for studies with multiple candidate mediators. A single-index model with a smooth link is considered in the outcome model to study the nonlinear joint mediation effect. Causal identification assumptions are discussed under the proposed framework. Multiply robust estimators are introduced for both full-ratio and fixed-index mediation scores. Sparsity in the mediator index is imposed that enables mediator selection and better interpretation. An index-score augmented procedure is introduced for inference. Asymptotic properties of the proposed estimators are discussed. Simulation studies demonstrate the performance of the proposed framework. We apply the method to the Anti-Amyloid Treatment in Asymptomatic Alzheimer&#x27;s Disease (A4) study, a randomized trial in preclinical Alzheimer&#x27;s disease. Because the hypothesized therapeutic pathway runs through neurodegeneration as a whole rather than through any single brain region, we target the joint mediation effect through regional MRI volume changes. The estimated mediation effect of brain atrophy on cognitive decline is not statistically significant, but the brain regions identified are consistent with existing knowledge.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41881v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34854v1" target="_blank" rel="noopener noreferrer">
-      TIDE-Flow: Fine-Grained Temporal Evidence and Structured Displacement Matching for Spike Optical Flow
+    <a href="https://arxiv.org/pdf/2611.41873v1" target="_blank" rel="noopener noreferrer">
+      Epoch Astrometry and Radial Velocities Jointly Resolve the Resoeccentric Degeneracy in Gaia-4: A Case Study and Forecast for Gaia DR4
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Hanwen Liang, Wenxuan Liu, Wenxin Huang, Jingling Yuan, Zhaofei Yu, Xian Zhong, Tiejun Huang</span>
+    <span class="paper-authors">Daniel A. Yahalomi, Tiger Lu, Quang H. Tran, Ben Cassese, Megan Bedell, Sarah C. Millholland</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Spike cameras capture high-speed motion through an integrate-and-fire mechanism, providing fine-grained temporal observations without exposure blur. However, their binary streams encode accumulated illumination rather than instantaneous intensity, making reliable motion estimation challenging. Existing spike-based methods exploit temporal aggregation to construct motion representations, but this process may weaken fine-grained firing patterns. Meanwhile, correlation-based estimators often rely on learned matching features without explicitly characterizing the spatial distribution and ambiguity of candidate displacements. To address these challenges, we propose TIDE-Flow, a spike-based optical flow estimation framework that jointly exploits Temporal Integration Evidence (TIE) and Displacement Evidence Encoding (DEE). TIE combines raw spike patterns, multi-scale firing statistics, temporal moments, and boundary-aware interval cues, preserving complementary temporal information before spatial feature compression. DEE further integrates structured candidate-grid features with explicit displacement statistics to characterize matching geometry and competing correspondences. Both components are incorporated into a difference-correlation recurrent refinement framework, enabling effective temporal motion modeling and correspondence estimation. Extensive experiments demonstrate the effectiveness of TIDE-Flow, with controlled ablations validating the contributions of temporal and displacement evidence modeling.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34854v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">The stellar reflex motion induced by a single planet on an eccentric orbit is degenerate, to first order in eccentricity, with that of two planets on circular, coplanar orbits at a 2:1 period commensurability -- the resoeccentric degeneracy. We fit models of a single eccentric planet and a near-2:1 pair to the RVs and the Gaia DR4 prerelease epoch astrometry of Gaia-4, separately and jointly. The two architectures provide comparably good fits to the RVs alone and to the astrometry alone. However, a joint model of the astrometry and RVs definitively favors the single eccentric planet solution, implying a dynamically hot past for Gaia-4b. With a simple analytic argument, we estimate that roughly one fifth of the planets precisely characterized by Gaia DR4 will be subject to the degeneracy. However, using this same analytic argument, we predict that the degeneracy can be resolved with sufficient RV follow-up for the majority of these systems. We provide a brief roadmap for identifying and resolving potentially degenerate systems with follow-up RVs, which will be necessary to accurately infer population-level statistics and evolutionary histories across the Gaia DR4 catalog.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41873v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34843v1" target="_blank" rel="noopener noreferrer">
-      Probing Visual Idiosyncrasies in Text-to-Image Models
+    <a href="https://arxiv.org/pdf/2611.41860v1" target="_blank" rel="noopener noreferrer">
+      Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Yongqian Peng, Hongjie Li, Yichao Zhou, Chi Zhang, Yixin Zhu</span>
+    <span class="paper-authors">Keisuke Watanabe, Kazuki Nakayashiki</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Text-to-Image (T2I) models turn short text descriptions into images, and the leading models now produce images of comparable visual quality. Whether their outputs still carry model-specific characteristics matters for attribution, for model comparison beyond aggregate quality, and for evaluations that assume anonymity. We ask whether images from frontier T2I models can still be classified by source, and which visual properties make this possible. Here we show that a standard ResNet-50 identifies the source of an image among HiDream-O1-Dev, FLUX.2-dev, HunyuanImage-3.0, and Qwen-Image-2512, the four highest-ranked open-source models on the Text-to-Image Arena, with 100.00% accuracy on held-out prompts. Human participants reach only 62.61% on the pairwise version of this task, so the distinguishing cues are not visually obvious. They are also not tied to a particular classifier and survive severe image corruptions and out-of-distribution prompts. We trace them to visual idiosyncrasies at three levels. Low-level texture statistics alone let a lightweight multi-layer perceptron match ResNet-50. Object layout, depth, and albedo estimated from the images each carry a source signal. Image captions reveal model-specific preferences in style and background that the prompts never specify. A one-sentence hint about these cues raises human accuracy by 9.03 percentage points. These idiosyncrasies make source classification a tool for measuring similarity between models and between real and generated images, and they caution against assuming anonymity in human preference evaluation of T2I models.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34843v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">When a person asks an AI assistant a question, the assistant may fetch a web page for that person and may then send the person to it. Site owners see both events in their logs, but to our knowledge prior studies count either crawler requests or referral traffic, not both on the same pages. We report an observational log study on glasp.co, a site of YouTube summary pages, covering tens of thousands of pages that ChatGPT&#x27;s user-triggered agent (ChatGPT-User) fetched over four weeks (27 October to 23 November 2026). The analysis plan was fixed in a private, time-stamped commit before the outcome window; it is not a public registration and cannot be verified from outside. Three one-sided hypotheses were tested with Holm correction. H1, that empty and missing pages are re-fetched more than article pages, was not supported: the adjusted re-fetch rate ratio for empty versus article pages was 0.84 (95% CI 0.81 to 0.87). Exploratory checks show this gap is fragile (0.96 (0.94 to 0.97) with all fetches as the outcome; not statistically different from 1 (1.14, 95% CI 0.98 to 1.32) among pages with four or more pre-period fetches), so the data do not establish the opposite either. H2, that article pages receive more assistant-referred visits than empty pages, was supported: among served visits the ratio ranged from about 1.7 to 2.7 across measures (planned estimate 2.43, 2.22 to 2.66), and it is larger when requests stopped by the site&#x27;s bot challenge are counted. H3, that more than 30% of fetched pages had no verified Bingbot or Googlebot crawl in the preceding 28 days, was supported (57.8%), but this measures how rarely these pages are crawled, not absence from the indexes. Pages were not randomized, so H1 and H2 are associations. The readout ran six days late, and the first three days were collected in one late run that may have lost rows; H2 and H3 should be read as exploratory.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41860v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34836v1" target="_blank" rel="noopener noreferrer">
-      Lattice gauge theory computation of $1/m_Q$ and $1/m_Q^2$ corrections to the quarkonium potential
+    <a href="https://arxiv.org/pdf/2611.41847v1" target="_blank" rel="noopener noreferrer">
+      New Methods of Cosmic Chronometer Identification Using Anomaly Detection
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Michael Eichberg, Marc Wagner</span>
+    <span class="paper-authors">Laura J. Hunt, Kevin A. Pimbblet, David M. Benoit</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">We compute the static quark-antiquark potential and its $1/m_Q$ and $1/m_Q^2$ corrections, i.e.\ the $1/m_Q$ potential and all $1/m_Q^2$ potentials, which can be expressed in terms of correlators of two field strength insertions, in SU(3) lattice gauge theory and provide parameterizations for quark-antiquark separations $0.2 \, \text{fm} \lesssim r \lesssim 0.7 \, \text{fm}$. The field strength insertions in generalized Wilson loops are renormalized using gradient flow, which also leads to small statistical uncertainties. All potentials are extrapolated to zero flow time and, in contrast to previous lattice studies, to the continuum, using three lattice spacings and four flow times. The spin dependent potentials are matched to the $\overline{\text{MS}}$ scheme at NLO and provided at $μ= 3 \, \text{GeV}$. They can easily be converted to specific heavy quark masses, e.g.\ for Born-Oppenheimer effective field theory studies of quarkonium.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34836v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">We present a machine learning based pipeline to flag cosmic chronometer candidates based on SDSS imaging for future spectroscopic observation so their CC status can be confirmed. Our method utilises outlier detection with a convolutional autoencoder concurrently with a K-means clustering classifier to identify CC candidates between 0.03&lt;z&lt;0.34 from the Galaxy and Mass Assembly (GAMA) survey with an accuracy, precision and recall of 0.819, 0.816, and 0.824 respectively. This method takes advantage of the difference between CCs and non-CCs when observed in the u-band and with the u-g and g-r colours. We evaluate the performance of the pipeline by assessing the misclassified samples, which we find to be intermediate-type galaxies that have properties similar to that of the correctly classified CC and non-CC samples. Finally, we compare the results of the H0 calculations, calculated with the differential age-redshift method, with parameter estimation performed using MCMC sampling. When using ML classified CCs with and without contamination of misclassified non-CCs, we find that the effect of contamination increases the uncertainty on H0.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41847v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34825v1" target="_blank" rel="noopener noreferrer">
-      Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection
+    <a href="https://arxiv.org/pdf/2611.41828v1" target="_blank" rel="noopener noreferrer">
+      Gaia in Technicolor. II. Overlooked Post-Common-Envelope Hot Subdwarf Binary Candidates Identified from Their Variability-Encoded CMD Trajectories
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Yihang Lu, Denica Kjorvezir, Ana Gjorgjevikj, Carola Doerr, Tome Eftimov</span>
+    <span class="paper-authors">Bennett C. Kirby, Brad N. Barlow, Violet Trbonja</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">LLM routing aims to choose, for each prompt, which model in a portfolio is most likely to answer correctly. This only makes sense when the benchmark contains enough prompt-specific variation for different models to be best on different inputs. On coarse-scored LLM benchmarks, however, many models often tie for the best score, and the single best model may already leave little room for improvement. We therefore propose a routeability-first audit, instantiated as RAP and RouteabilityBench, a runnable claim-verification package. The audit is retrospective: it runs once the benchmark-portfolio score matrix exists and before router comparisons are interpreted as general evidence, rather than certifying a portfolio that has not yet been evaluated. Across four benchmarks and 66 LLMs, generic routing enhancements such as larger embedding sets, dimensionality reduction, selective abstention, clustering, and stronger regressors do not consistently outperform the single best model. The clearest positive evidence is concentrated in portfolio-dependent Omni-MATH settings, while GPQA, MMLU-Pro, and IFEval show different ways in which routing can remain hard or predictor-sensitive. Our practical recommendation is that routing gains should be reported together with routeability diagnostics, tied-best analysis, portfolio construction details, and family-corrected statistical tests.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34825v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Hot subdwarfs are low-mass, core helium-burning objects that likely formed through binary interactions when their main sequence progenitors ascended the red giant branch. They serve as important probes of binary evolution and can be progenitors of Type Ia supernovae and gravitational wave emitters. Most hot subdwarfs in compact binaries show light curve variations that can be modeled to determine properties of the stars and the system, making photometric surveys like Gaia, TESS, and ZTF invaluable. However, searches for new hot subdwarf binaries typically begin with candidate catalogs that, by design, are filtered by astrometric, photometric, and crowding cuts, leaving out many interesting systems. In Paper I, we used near-simultaneous GBP, G, and GRP multi-epoch photometry of 11.7 million Gaia DR3 sources to construct a variability-encoded color-magnitude diagram (VECMD), in which each type of variable traces a distinct trajectory through the CMD. Because this trajectory shape does not depend on parallax precision, it can be used to find and classify variable hot subdwarfs that catalogs might leave out. Here we search 5,782 sources in the hot subdwarf region of the Gaia CMD that were excluded from the catalogs of R. Culpan et al. (2022). Rather than relying on astrometry, we preliminarily classify objects solely based on the shapes of their CMD trajectories and phase-folded light curves. We identified 27 new compact hot subdwarf binary candidates: 15 eclipsing HW Vir-type systems and 12 reflection effect systems. Of these, 23 had never been identified as hot subdwarfs. Spectroscopic follow-up is needed to confirm their nature. We are working to extend our methodology to search for hot subdwarfs in other regions of the VECMD and to build machine-learning models to discover and classify systems efficiently based only on their CMD trajectory shapes.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41828v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34788v1" target="_blank" rel="noopener noreferrer">
-      Rugosity as a measurement-induced relative entropy
+    <a href="https://arxiv.org/pdf/2611.41795v1" target="_blank" rel="noopener noreferrer">
+      Higher-order Yurinskii coupling
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Lucas Chibebe Céleri, Diogo de Oliveira Soares-Pinto</span>
+    <span class="paper-authors">Matias D. Cattaneo, Ricardo P. Masini, William G. Underwood</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Quantum-state rugosity quantifies the departure of a quantum state from the flat superposition associated with a prescribed basis. We show that rugosity equals the classical relative entropy generated by the binary flat-state measurement. This identity gives two hypothesis-testing interpretations. Rugosity is the asymptotic discrimination exponent under repeated flat-state measurements and the exact finite-copy exponent under unrestricted quantum testing with zero type-I error. For smoothly parametrized states, we relate its local variation to the Fisher information accessible through the prescribed measurement. Using the local expansion of quantum relative entropy, we derive a bound on rugosity sensitivity in terms of the entropy-production susceptibility of a subsequent thermal reset. This susceptibility is given by the Bogoliubov-Kubo-Mori Fisher information. Finally, we formulate a measurement-dependent quantum speed limit whose endpoint distinguishability is determined by rugosity. These results connect quantum-state rugosity with statistical discrimination, thermal reset, and the geometry of experimentally accessible probability distributions.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34788v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Yurinskii&#x27;s coupling is a popular and widely applicable result establishing Gaussian strong approximations for sums of independent random vectors. We present a higher-order generalization of Yurinskii&#x27;s method, approximately matching all moments up to order $k \in \mathbb{N}$ rather than solely the mean and covariance. The resulting couplings permit non-Gaussian target distributions and sharpen classical bounds on the $\ell_p$-coupling error. A principal motivation for our work is to study nonparametric and multiplier bootstrap procedures for statistical inference. Our approximate moment matching framework is well suited to such analyses because both of these bootstrap schemes reproduce certain empirical moments, thereby enabling refined coupling bounds. We use our main results to construct strong approximations for empirical processes, obtaining explicit bootstrap coupling rates in VC-type classes. As an application, we establish the asymptotic validity of uniform bootstrap confidence bands for local polynomial estimators under weaker bandwidth conditions than those required by existing second-order Yurinskii results. A detailed literature survey compares a wide range of couplings, and we identify settings in which our bounds are the best available. Further contributions include Prokhorov metric bounds, distributional approximations for maximum statistics and anti-concentration inequalities for Gaussian process suprema.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41795v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34781v1" target="_blank" rel="noopener noreferrer">
-      Comparative Study of Deep Learning Architectures for Brain Tumour Classification
+    <a href="https://arxiv.org/pdf/2611.41785v1" target="_blank" rel="noopener noreferrer">
+      LLMs Leak Secrets Through Unrelated Outputs
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Prisha Gupta, Pradeep Kumar Gupta</span>
+    <span class="paper-authors">Kayshav Bhardwaj, Yigitcan Kaya, Christopher Kruegel, Giovanni Vigna</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Accurate and early classification of brain tumours from magnetic resonance imaging (MRI) is essential for treatment planning, yet many published deep learning studies are trained and tested on small, single-source datasets, reporting accuracies that may not hold outside these datasets. This study compares six deep learning architectures for four-class classification (healthy, meningioma, glioma and pituitary tumour): a baseline convolutional neural network (CNN), an attention-based CNN, ShuffleNet, and EfficientNet-B0, ResNet-50 and Xception augmented with the Convolutional Block Attention Module (CBAM). The models were trained on a corpus assembled from four publicly available MRI datasets. Because these datasets carry no patient identifiers, a leakage-aware pipeline was developed that removes exact duplicates using MD5 hashing (550 images) and near-duplicates using perceptual hashing (8,024 images), and assigns visually similar images to the same fold during 5-fold group cross-validation. A leave-one-dataset-out (LODO) test on a fully held-out dataset was used to measure cross-dataset generalisation. Under a conventional random split, ShuffleNet achieved 97.1% accuracy with 1.2M parameters. Under leakage-aware group K-fold cross-validation, ShuffleNetV2 (98.41%) and EfficientNet-B0 (98.23%) were statistically indistinguishable (paired t-test, p = 0.19), and both significantly outperformed the custom CNNs. On the held-out dataset, accuracy dropped for every model: EfficientNet-B0 generalised best (78.4%), while ShuffleNetV2 fell to 66.2%. Glioma-meningioma confusion was the dominant error mode, and Grad-CAM maps showed that predictions were driven by tumour regions. These results indicate that in-distribution accuracy alone overstates real-world performance and that leakage-aware and cross-dataset evaluation should be reported alongside it.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34781v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Privacy defenses for large language models (LLMs) generally assume that confidential context remains safe unless a response repeats or implies it. We show that secrets in a model&#x27;s context also perturb its token probability distribution on unrequested tasks, creating an inference-time statistical channel we call subliminal leakage. In an open-weight setting, an adversary can rank candidate secrets directly by evaluating the teacher-forced log-likelihood of observed outputs under the victim model. When we place a four-digit PIN in Qwen3-8B&#x27;s system prompt alongside a secrecy instruction and request random integer lists, a single output identifies the active condition across four PINs and a no-password control with 77.2% accuracy (20.0% chance), remaining above 73% after removing exact matches, digit permutations, and Hamming-distance-1 neighbors. Aggregating roughly 20 strictly filtered outputs recovers 24 of 50 held-out PINs (48%) exactly across all 10,000 candidates (0.01% chance) and places 36 of 50 (72%) in the top five. Same-model detection generalizes across Qwen3-8B (68.6%), Phi-3.5-Mini (59.1%), and OLMo-2-7B (44.3%) against a 14.3% baseline, and stays at 44.0% (20.0% chance) even when the prompt warns of leakage audits. Hidden-state probes confirm that PIN digits remain linearly decodable during generation, showing that lexical filters and secrecy instructions leave open a statistical channel in stochastic outputs.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41785v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34753v1" target="_blank" rel="noopener noreferrer">
-      periapsis: A Comprehensive Orbital Fitting Package
+    <a href="https://arxiv.org/pdf/2611.41780v1" target="_blank" rel="noopener noreferrer">
+      From molecular to atomic superionic water under extreme confinement and pressure
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Evan Kerr, Matthew Whitaker, Anil Seth, Jay Strader, Maximilian Häberle, Sebastian Kamann</span>
+    <span class="paper-authors">Ioachim G. Dusa, Chris J. Pickard, Angelos Michaelides, Christoph Schran</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">We introduce a new Python package \texttt{periapsis}, which computes posterior distributions for a variety of orbital parameters given astrometric and/or radial velocity data. \texttt{periapsis} not only returns posterior distributions, but also a variety of statistics assessing convergence and fit metrics as well as plotting capabilities for visualizing the orbital systems. In this paper, we describe our various methods for fitting Keplerian orbits to both astrometric and radial velocity data. We then show the breadth of binary systems that \texttt{periapsis} can characterize by comparing our computed parameters with known orbital systems. Finally, we discuss how \texttt{periapsis} will be a helpful tool for future data releases like \textit{Gaia} DR4 and \textit{Roman}.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34753v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Confined at the nanoscale, water forms phases with no bulk counterpart. It turns superionic at around 10 GPa, an order of magnitude below bulk, while preserving its molecular identity. In contrast, bulk water becomes superionic and non-molecular only under extreme conditions, beyond 100 GPa and thousands of kelvin. How these two superionic states connect, where confinement meets extreme pressure, remains unexplored. Here, using machine learning potentials at first-principles accuracy, we map the phase behaviour of water confined between idealised walls from ambient conditions to 550 GPa. We find that confined water hosts two distinct superionic states: a molecular one that persists up to 225 GPa, and an atomic one with symmetric O-H-O bonds at even higher pressures. Across this crossover, proton transport changes from the Grotthuss mechanism to angular hops of the hydrogens about the oxygens. Replacing the idealised walls with fully flexible diamond surfaces, we find that both transport regimes persist. Electronically, the oxygen lone pairs survive compression and the band gap of the water-wall system falls well below that of bulk water. Confinement thus opens a new route to high-pressure phases of water, reshaping its structure, proton dynamics and electronic properties alike.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41780v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34732v1" target="_blank" rel="noopener noreferrer">
-      A general-purpose electron density model for molecular chemistry
+    <a href="https://arxiv.org/pdf/2611.41777v1" target="_blank" rel="noopener noreferrer">
+      From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Paolo Pegolo, Joseph W. Abbott, Michele Ceriotti</span>
+    <span class="paper-authors">Jiaqi Li, Guangming Wang, Shuntian Zheng, Xiaoman Lu, Hoang Hai Pham, Shuyan Zhang, Yue Wen, Yixian Shen, Yongbo Chen, Sai Gu, Hesheng Wang, Yu Guan</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Universal machine-learning potentials predict molecular structure and stability at the accuracy of quantum mechanics, for a fraction of the cost. Properties derived instead from knowledge of the electronic structure give profound insights into chemical reactivity, but are not accessible with the same ease or transferability. We train PET-rho-OMol25, a model of the ground-state electron density and spin polarization of molecular systems on four million OMol25 structures in multiple charge and spin states. The model makes predictions for entire proteins in a few seconds on a single GPU, and enables estimation of important diagnostics of molecular structure and reactivity, such as vibrational Stark measurements, halogen $σ$-holes, hydrogen-bond basicities and core-level shifts, as well as spin density for redox chemistry and magnetism. PET-rho-OMol25 has an accuracy close to density-functional theory, with its least reliable predictions flagged by its built-in uncertainty estimator, for most properties and classes of compounds. It can be used as a drop-in replacement for electronic-structure calculations of the density, making insightful analyses available for larger and more complex structures.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34732v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Streaming video Large Language Models (LLMs) attend to growing visual histories, increasing Key--Value (KV) cache and per-frame attention cost with video length and threatening real-time processing. Recent video LLMs introduce textual timestamps, which improve temporal grounding but further strain the token budget. Existing pruning retains selected visual tokens from each frame, discarding evidence while leaving timestamps underused as memory. We instead view compression as evidence consolidation: discarded visual information should survive in retained visual tokens and timestamps, without training or additional long-term KV-cache positions. To make retained visual tokens effective evidence carriers, we propose CoverFold, a causal pruner that protects temporal changes, selects representatives spanning diverse visual content, and folds similar discarded features into them. To preserve fine details folding may obscure, we further introduce Timestamp Evidence Consolidation (TEC), a plug-and-play module that exploits the frozen LLM&#x27;s existing timestamp-attention pathway to transfer original dropped-token evidence into timestamps before eviction. Together with CoverFold, it improves Charades-STA mIoU by 9.03 over NovaCov at 12.5% retention, reaching 94.7% of unpruned accuracy, with 6.7% extra per-step latency at one hour. Our full approach achieves 4.6X faster per-frame processing than unpruned inference at 10 minutes and supports hour-long streams with only 14.44 GiB of GPU memory. Code will be released at https://github.com/JiaqiLi404/TEC.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41777v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34726v1" target="_blank" rel="noopener noreferrer">
-      Hierarchical Graph Metanetworks
+    <a href="https://arxiv.org/pdf/2611.41753v1" target="_blank" rel="noopener noreferrer">
+      Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis</span>
+    <span class="paper-authors">Yanan Liu, Xiaohan Yuan, Xuan Yang, Siqi Xie, Hao Zhang, Kangjian He, Hao Li, Yao Hao Teo, Tony Li, Mark Y Chan, Ching Hui Sia, Jiayu Feng, Roger Foo, Dan Xu, Lei Li</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">The emerging field of weight space learning has demonstrated the potential to enable metanetworks, i.e. models that process neural network (NN) data, to support several steps of the machine learning lifecycle, from model optimisation to evaluation and adaptation. However, this potential has yet to materialise beyond small-scale MLPs or CNNs: most current models, including message-passing based graph metanetworks (GMNs), operate exclusively at the finest level of granularity, processing every neuron and weight of the input model. Their cost therefore scales with the number of parameters. Yet NNs are inherently organised hierarchically, with neurons forming layers and layers forming blocks and modules. Additionally, several of their properties, such as Lipschitz upper bounds and generalisation measures, are compositions of layer- and block-level quantities. To incorporate this inductive bias, we introduce Hierarchical Graph Metanetworks (H-GMNs), which leverage the input architecture&#x27;s hierarchy to coarsen and refine the graph using permutation-symmetry-preserving pooling and un-pooling layers. Further, we extend H-GMNs to Transformers by introducing a graph construction that preserves permutation symmetries and enables multi-level pooling. Our evaluation includes new ResNet-18, ViT and varying ViT model zoos of up to 86M parameters, on tasks spanning model evaluation (an analytic Lipschitz bound proxy, generalisation and robustness prediction), testing (backdoor detection) and editing (pruning). Experimental results show that, compared to non-equivariant alternatives and flat GMNs, H-GMNs are markedly more sample-efficient, and their cost remains nearly constant as metanetwork depth grows, allowing deeper and more expressive processing where flat GMNs run out of memory, without compromising accuracy, which in certain cases considerably improves.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34726v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">We propose Echo4DMesh, an implicit echo based 4D cardiac reconstruction framework that couples patient-specific geometry estimation with temporally consistent mesh generation. Specifically, we use a conditional signed distance function (SDF), pretrained with statistical shape priors, to constrain unobserved anatomy. Then, we propose a SDF-tailored differentiable rendering strategy, jointly refining shape and transducer parameters from 2D masks without paired clinical 3D supervision. To maintain temporal correspondence, we utilize a neural velocity field to propagate a fixed-topology reference mesh, with a radial SDF alignment (RSA) correcting propagated vertices toward the evolving SDF surfaces. Its temporally consistent extension (TC-RSA) integrates bidirectional trajectory fusion and adjacent-frame vertex blending with SDF correction to reduce accumulated drift while preserving surface agreement. Experiments on five synthetic and clinical datasets spanning healthy and pathological anatomy demonstrate reconstruction accuracy, adaptation across disease cohorts, and applicability to whole-heart modeling. Echo4DMesh achieved 98.35\% observed-view Dice on a public clinical benchmark. Patient-matched 3D CT evaluation yielded 90.07\% 3D left-ventricular Dice and 1.81 mm average symmetric surface distance after similarity alignment. Dynamic validation using cine MRI-derived pseudo-echo inputs achieved 94.43\% mean 4D left-ventricular Dice and an absolute ejection-fraction error of 1.62\%. Code will be available upon acceptance of the manuscript for publication via https://github.com/lya19971103/Echo4DMesh.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41753v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34721v1" target="_blank" rel="noopener noreferrer">
-      Privileged On-Policy Distillation for Calibrated Alzheimer&#x27;s Diagnosis With Missing Modalities
+    <a href="https://arxiv.org/pdf/2611.41743v1" target="_blank" rel="noopener noreferrer">
+      What is non-hyperbolicity, that we should be mindful of it? Noise as a constituent of chaos
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Vo Minh Khoi Nguyen, Dat Tien Chung, Quang Minh Khoa Le, Duc Khang Nguyen, Le Thien Phuc Nguyen, Hoang Thien Nguyen, Minh Huu Nhat Le, Phat K. Huynh, Cuong Tuan Nguyen, Thanh Huy Nguyen, Ulas Bagci</span>
+    <span class="paper-authors">Igor A. Khovanov</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Alzheimer&#x27;s disease is diagnosed from clinical, biospecimen and imaging evidence, but few patients undergo every test. Because these modalities are complementary, a missing one has many plausible values. Most existing methods leave it out or train on one estimate, so their classifier never sees its other values, and the estimate is never checked against the diagnosis. We address both gaps with on-policy distillation: the model fills in the missing modalities itself, and teachers with information available only in training grade these fills. Our method, Graded Rollout Imputation with Privileged teachers, draws several fills, one modality at a time. An imputation teacher that knows the diagnosis grades each step, bringing the outcome into the imputation as statistical practice recommends. A diagnosis teacher that sees all real modalities supplies a soft target. Trained on fills that vary, the model learns a confidence that reflects what the missing tests leave open, and it diagnoses from a single rollout. On the Alzheimer&#x27;s Disease Neuroimaging Initiative cohort, it outperforms state-of-the-art baselines. On two external cohorts, it remains competitive in discrimination and, even after every method is recalibrated, its calibration error is level with the lowest on both. Added to three of these baselines, the teachers improve each of them. Our method offers a single, well-calibrated model for whatever combination of tests a patient has received.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34721v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">No chaotic trajectory has ever been observed free from perturbation: in experiments, it arises from thermal and environmental fluctuations, while in numerical simulations, it stems from truncation and round-off errors. I argue that this ubiquitous presence of noise carries three fundamental consequences for the study of chaotic dynamical systems. First, a typical chaotic trajectory, whether computed or measured, has the status of a realization of a stochastic process rather than of an exact deterministic solution, and must be treated as such. This profoundly affects data-driven machine-learning models. Second, the noisy system itself becomes the proper object of study, where the noise intensity sets a fundamental resolution limit below which the fine structure of an attractor ceases to have physical meaning. Third, the dynamical role of noise depends entirely on the question being asked. While noise obscures non-hyperbolicity in bulk statistics at any fixed noise level, it actively exposes specific underlying structures of the attractor through rare large deviations and the precise manner in which predictability is lost. I present evidence supporting this framework for quasi-hyperbolic and non-hyperbolic attractors. Finally, I examine the implications for numerical practice and data-driven modeling, and outline open problems.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41743v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34718v1" target="_blank" rel="noopener noreferrer">
-      ENSO-linked redistribution of post-monsoon tropical cyclone energy between the Arabian Sea and the Bay of Bengal: 1982--2025
+    <a href="https://arxiv.org/pdf/2611.41722v1" target="_blank" rel="noopener noreferrer">
+      Stable3R: Streaming 3D Reconstruction with Stable Geometric References
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Prashant Saini, Rishikesh Yadav, Sarita Azad</span>
+    <span class="paper-authors">Jincheng Xiong, Jiarong Han, Hang Zhang, Mu Xu, Ming Qian</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Tropical cyclones in the North Indian Ocean (NIO) form in two sub-basins, the Arabian Sea (AS) and the Bay of Bengal (BoB), which are usually studied separately, with their relationship to the El Niño-Southern Oscillation (ENSO) treated as stationary. We develop a joint inter-basin statistical framework and apply it to 416 disturbances from quality-controlled IBTrACS best tracks for 1982--2025, with harmonised IMD and JTWC intensities, ERA5 and ERSSTv5. The framework tests whether ENSO changes the basin total or redistributes energy between the sub-basins, separates its effect on formation from that on intensification, attributes each sub-basin&#x27;s response to environmental terms along individual tracks, and tests stationarity and the record length needed to detect trends. In October-December, ENSO redistributes rather than changes the total: for a one-standard-deviation increase in Niño-3.4 (about 1 $^\circ$C), accumulated cyclone energy (ACE) is multiplied by 1.89 in the AS and by 0.63 in the BoB, while the NIO total shows no detectable change (factor 0.99 [0.74, 1.32]). ENSO acts on intensification, with no detectable effect on formation: the odds that a cyclonic storm becomes very severe rise about fourfold in the AS and halve in the BoB, through lower vertical wind shear (VWS) over the AS and weaker low-level vorticity over the BoB. The relationship has changed: El Niño lowered total NIO energy in 1982--2003, but in 2004-2025 AS gains balanced BoB losses (change p = 0.016). Very severe storms and rapid intensification increased in the AS only, and no 15-year window detects this increase, so about three decades of data are needed. The post-monsoon IOD signal can hardly be separated from ENSO, and August Niño-3.4 gives modest skill for the AS-BoB partition but none for the basin total.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34718v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41722v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34708v1" target="_blank" rel="noopener noreferrer">
-      From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs
+    <a href="https://arxiv.org/pdf/2611.41712v1" target="_blank" rel="noopener noreferrer">
+      Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Jinchuan Zhang, Lei Gao, Hongyu Jiang, Chong Mu, Chenang Cai, Ke Yan</span>
+    <span class="paper-authors">Oguzhan Katar</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Temporal knowledge graphs (TKGs) continually introduce emerging entities whose interaction histories evolve from zero-shot debuts into sparse, bursty few-shot trajectories. However, current paradigms are fragmented: pattern-transfer methods lack catalog-wide event memory, whereas online memory models suffer from endpoint-role asymmetry that degrades unseen-answer ranking. Furthermore, sparse early interactions exhibit both long-range dispersion and local redundancy under skewed distribution. To address these challenges, we propose INSPIRE (Integrating Shared Patterns and Individual Evidence for Reasoning), a two-stage forecasting framework over a known catalog. In Stage I, INSPIRE learns an availability-aware shared-pattern predictor that fuses event-updated memory across the full candidate catalog while applying coordinated query- and catalog-side masking. Subsequently, Stage II freezes this predictor and optimizes a lightweight individual-evidence adapter (EA) combining textual semantic priors with correlation-weighted long-range event statistics under support- and role-balanced co-answer supervision with prior-odds debiasing and soft residual alignment. In addition, we decompose evaluation by endpoint roles and track longitudinal emerging-answer cohorts via query-micro and answer-entity macro metrics. Across four benchmarks based on the ICEWS and GDELT event datasets, INSPIRE improves Emerging MRR by 16.73%-88.83% over the strongest baselines. Relative to paired Stage I predictors, EA further increases Emerging MRR by 8.28%-32.63%, Answer-new MRR by 7.81%-41.24%, and cohort macro MRR by 9.64%-39.94%, gains attributed to semantic priors and candidate-level score competition suppressing mismatched established competitors without zero-support prior shortcuts. The official code is publicly available at https://github.com/KcAcoZhang/INSPIRE.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34708v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Shapley-type explanations of machine learning models, including large language models (LLMs), are computed from a value function on the $2^N$ coalitions of $N$ players, stored as an order-$N$ tensor. In a tensor-train or matrix product state representation, the smallest bond dimension at a cut $L|R$ is the Schmidt rank $χ$ of the unfolding. We show that $χ$ counts, to within two, the linearly independent interaction patterns that cross the cut: $\mathrm{rank}\,C\leχ\le\mathrm{rank}\,C+2$, where $C$ is the matrix of Harsanyi dividends of coalitions with players on both sides. For dividends supported on a given family of coalitions the generic $χ$ is a bipartite matching number, which gives closed forms for games of degree at most $k$. Symmetric, threshold and glove games have $χ\le\min(|L|,|R|)+1$ although their dividends can be dense, additive games with nonzero weights on both sides have $χ=2$, and pairwise games are fixed to within two by their cross-cut interaction matrix. As quantum states, nondegenerate additive and multiplicative games are locally equivalent to the W and Greenberger-Horne-Zeilinger states. Numerical ranks obey the sandwich up to factors $\varphi^{\pm N}$, with $\varphi$ the golden ratio, and losslessly in the Walsh-Hadamard (Fourier) basis, where the cross-cut block is a rescaled Banzhaf interaction matrix. Let $γ$ be the variance share of the Fourier coefficients that straddle the cut. For $γ\le1-2^{1-\min(|L|,|R|)}$ we give the largest Rényi-$α$ entropy compatible with $γ$ and the cut size. For $γ&gt;0$ it is bounded uniformly in $N$ for $α&gt;1$ and unbounded for $α\le1$, and no lower bound in terms of $γ$ exists. All bounds were checked on 6,720 random games and structured families. Exact value tensors of six LLMs on sentiment sentences have moderate ranks, smaller in the word order than in random orders.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41712v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
 
 <article class="paper-card">
   <h3 class="paper-title">
-    <a href="https://arxiv.org/pdf/2611.34694v1" target="_blank" rel="noopener noreferrer">
-      Automatic dual basis sets for self-consistent field calculations
+    <a href="https://arxiv.org/pdf/2611.41706v1" target="_blank" rel="noopener noreferrer">
+      Are AI Watermarks Valid?
     </a>
   </h3>
   <p class="paper-meta">
-    <span class="paper-authors">Joonatan Huhtasalo, Susi Lehtola</span>
+    <span class="paper-authors">Nghi Dao, Xiaoyu Wu, Zhiwei Steven Wu, Adam Block</span>
     <span class="paper-dot">•</span>
-    <span class="paper-date">2026-11-25</span>
+    <span class="paper-date">2026-11-30</span>
   </p>
-  <p class="paper-abstract">Density functional theory (DFT) has long been the workhorse of electronic structure theory, and it is experiencing a new boom thanks to big data applications and machine learning. A DFT calculation requires the iterative solution of the self-consistent field (SCF) problem, whose cost is the product of (i) the number of SCF steps and (ii) the cost of a single step. The number of SCF steps depends strongly on the initial guess, regardless of the SCF algorithm, and quantitative DFT accuracy is known to require at least a polarized triple-$ζ$ basis set. However, a qualitatively correct solution may often be found already in a smaller \emph{dual basis} (DB), which can then bootstrap a calculation in the full basis set. Traditionally, the DB is chosen by hand for each application to enable robust convergence to the ground state. In this work, we pursue automatic generation of DBs for SCF calculations. Our generator constructs a pruned orbital basis from the target orbital basis for a predefined precision threshold and a given Fock matrix. As expected, the larger the basis set is, the smaller the fraction of kept basis functions. The DBs produced by our algorithm exhibit similar performance for a wide range of systems from the first 4 periods of the periodic table. Ultimately, we find that presently available initial guesses for the Fock matrix are not accurate enough to unlock the use of adaptive basis sets, and believe that the same limitation may hold for similar attempts for basis compactification.</p>
-  <a class="paper-link" href="https://arxiv.org/pdf/2611.34694v1" target="_blank" rel="noopener noreferrer">
+  <p class="paper-abstract">Watermarking has emerged as a promising approach to identifying AI-generated content with statistically rigorous control over false-positive rates (FPR). In this work, we show that existing watermarks often fail to achieve their advertised control. First, many watermarking schemes guarantee validity only on average over the random watermark `key&#x27;, while deployment requires controlling false positives for the fixed key that is actually used. Second, while a common approach used in the literature is to employ conformal-based approaches to resolve this problem by using a held-out set to estimate a detection threshold and provide validity for a fixed key, this approach critically relies on exchangeability between calibration and deployment data, which can fail even under seemingly benign distribution shifts. We show empirically that both issues lead popular schemes such as textGrain (currently deployed by OpenAI) and SynthID (currently deployed by Google and adapted by Anthropic) to fail to provide the intended FPR control, resulting in a significant rate of content incorrectly being flagged as AI-generated. To address the gap between claimed and actual FPR, we adopt the PAC-validity framework, which adjusts detection thresholds to control FPR with high probability over keys, at a small cost in TPR for most watermarks. Taken together, our results suggest that the use of watermarks in high-stakes contexts where the cost of a false positive is high should be approached with caution and, in such settings, the community should move away from the conformalized statistical tests that are frequently deployed today in favor of the PAC-validity framework.</p>
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.41706v1" target="_blank" rel="noopener noreferrer">
     View PDF →
   </a>
 </article>
